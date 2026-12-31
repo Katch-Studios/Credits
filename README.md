@@ -26,6 +26,10 @@
 * 6.ogg - Wild Unknown
 * 7.ogg - Wild Unknown
 * Founder (8.ogg) - Charlee T. Von Linsowe Jr
+* Overture (9.ogg) - Charlee T. Von Linsowe Jr
+* Chimera (10.ogg) - Charlee T. Von Linsowe Jr
+* Founder (11.ogg) - Charlee T. Von Linsowe Jr
+
 ## Green Grove
 * Charlee T. Von Linsowe Jr (Fluix) - Lead programmer
 * Aiden Parker Von Linsowe (Docellius) - Artist, Composer, Writer, Game Design
